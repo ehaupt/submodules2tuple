@@ -37,3 +37,7 @@ GH_TUPLE=       mywave82:adplug:fc28b7e:adplug/playopl/adplug-git \
                 mywave82:timidity:8a7f398:timidity/playtimidity/timidity-git
 
 ```
+
+## License
+
+BSD-3-Clause, see [LICENSE](LICENSE).
